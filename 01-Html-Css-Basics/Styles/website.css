@@ -1,0 +1,55 @@
+ /* noraml button styles */
+         .css-subscribe-btn {
+            background-color: rgb(200, 0, 0);
+            color: white;
+            border: none;
+            border-radius: 2px;
+            cursor: pointer;
+            height: 36px;
+            width: 120px;
+            font-size: 15px;
+         }
+         .css-join-btn {
+            margin-left: 10px;
+            height: 36px;
+            width: 80px;
+            border: 1px solid rgb(41, 118, 221);
+            border-radius: 2px;
+            font-size: 15px;
+            cursor: pointer;
+            color: rgb(41, 118, 221);
+            transition: background-color 0.15s;
+         }
+         .css-tweet-btn {
+            height: 36px;
+            margin-left: 10px;
+            width: 100px;
+            border-radius: 18px;
+            color: white;
+            background-color: rgb(2, 158, 255);
+            font-size: 15px;
+            cursor: pointer;
+            transition: box-shadow 0.15s;
+         }
+         
+          /* hovering on buttons*/
+          .css-subscribe-btn:hover {
+             background-color: rgba(200, 0, 0, 0.7);
+          }
+          .css-subscribe-btn:active {
+            background-color: rgba(200, 0, 0, 0.4);
+          }
+          .css-join-btn:hover {
+            background-color: rgb(41, 118, 221);
+            color: white;
+          }
+          .css-join-btn:active {
+            background-color: rgba(41, 118, 221,0.8);
+          }
+          .css-tweet-btn:hover {
+            background-color: rgba(2, 158, 255,0.8);
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+          }
+          .css-tweet-btn:active {
+            background-color: rgba(2, 158, 255,0.6);
+          }

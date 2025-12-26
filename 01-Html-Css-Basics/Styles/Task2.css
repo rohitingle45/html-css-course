@@ -1,0 +1,42 @@
+ .css-anchor-link {
+        color: #146eb4;
+        font-size: 20px;
+     }
+     .css-paragraph {
+        color: #248823;
+        font-size: 20px;
+        font-weight: bold;
+     }
+     #css-p{
+        font-size: 20px;
+     }
+      .css-add-to-cart-btn {
+             width: 180px;
+            height: 40px;
+            background-color:rgb(255, 216, 20);
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 20px;
+            font-family:Arial, Helvetica, sans-serif;
+            border: none;
+            cursor: pointer;
+            margin-right: 12px;
+        }
+        .css-by-now-btn {
+             width: 180px;
+            height: 40px;
+            background-color:rgb(247, 137, 20);
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 20px;
+            font-family:Arial, Helvetica, sans-serif;
+            border: none;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+        .css-add-to-cart-btn:hover{
+            background-color:rgba(255, 216, 20,0.8) ;
+        }
+        .css-by-now-btn:hover {
+            background-color: rgba(247, 137, 20,0.8);
+        }

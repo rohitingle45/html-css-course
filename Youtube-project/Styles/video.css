@@ -1,0 +1,74 @@
+
+.css-thumbnail {
+    width: 100%;
+}
+
+.css-video-preview {
+  padding-left: 20px;
+}
+.css-channel-picture {
+  
+    
+}
+.css-video-info {
+   
+    
+}
+.css-video-title {
+    margin-top: 0px;
+    margin-left: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 18px;
+}
+.css-profile-picture {
+    width: 36px;
+    border-radius: 50px;
+    
+}
+.css-thumbnail-row {
+    margin-bottom: 12px;
+    position: relative;
+}
+.css-video-author,.css-video-stats{
+    margin-left: 5px;
+    font-size: 13
+    px;
+    color: rgb(96,96,96);
+}
+.css-video-author {
+    margin-bottom: 4px;
+}
+.css-info-grid {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+.css-video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 40px;
+}
+@media(max-width:600px) {
+    .css-video-grid {
+    grid-template-columns: 1fr 1fr;
+
+    }
+}
+.css-video-time {
+    background-color: black;
+    width: 40px;
+    font-size: 14px;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+    font-weight: 500;
+    padding-right: 1px;
+    padding-left: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 2px;
+    z-index: 0;
+}

@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+     height: 100vh;
+     background-color: black;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 20px;
+     perspective: 800px;
+
+}
+.box {
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    cursor: pointer;
+    
+    /*
+    transition-property: background-color;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 1s;
+    */
+    
+    /* transition: all 1s ease-in 0s; */
+    transition: all 3s;
+     /* 
+      */
+    /* transform: skewY(-30deg);  */
+}
+
+.box:hover {
+    /*
+        background-color: blueviolet;
+        width: 250px;
+        height: 300px;
+    */
+    /* transform: scale(2); */
+    /* transform: scaleX(2); */
+    /* transform: scaleY(2); */
+
+    /* transform: rotate(30deg);
+    transform: rotate(-30deg); */
+
+    /* transform: translate(100px,200px); */
+    /* transform: translateX(500px); */
+
+    /* transform: skew(30deg);
+    transform: skew(-30deg);
+    transform: skewX(30deg); */
+    /* transform: skewY(30deg);
+    transform: skewY(-30deg); */
+
+    /* transform: rotateX(90deg);
+    transform: rotateX(-90deg); */
+}
